@@ -1,0 +1,15 @@
+{
+  "message": "Carla soledad \nLeguizamon \n36509658\nPilar\n$1.000,000\nSi tengo recibo de sueldo cobro en el banco de la nacion\n1128634761",
+  "intent": "DATOS",
+  "action": "PROCESAR_DATOS",
+  "response": "¡Muchas gracias! 🙌 Recibimos tus datos correctamente. \n\nUn asesor de *Víctor Hogar* revisará tu solicitud y te contactará a la brevedad por este mismo medio. ¡Que tengas un excelente día!",
+  "session": {
+    "nombre_completo": "Carla Soledad Leguizamon",
+    "dni": "36509658",
+    "localidad": "Pilar",
+    "monto_solicitado": 1000000,
+    "telefono": "1128634761",
+    "banco": "Banco de la Nación",
+    "producto_interes": null
+  }
+}

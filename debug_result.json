@@ -1,0 +1,15 @@
+{
+  "message": "Luca Dessena 48379858",
+  "intent": "DATOS",
+  "action": "PROCESAR_DATOS",
+  "response": "ℹ️ *Información incompleta*\n\nRecibimos parte de tu información, pero para completar la solicitud faltan estos campos: *Localidad, Monto solicitado, Banco/Brou*.\n\n⚠️ Por favor, **envía TODOS los datos solicitados completos en un solo mensaje** para que podamos procesar tu solicitud correctamente. 🙌",
+  "session": {
+    "nombre_completo": "Luca Dessena",
+    "dni": "48379858",
+    "localidad": null,
+    "monto_solicitado": null,
+    "telefono": null,
+    "banco": null,
+    "producto_interes": null
+  }
+}

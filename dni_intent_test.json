@@ -1,0 +1,15 @@
+{
+  "message": "moto 110 con dni",
+  "intent": "CREDITO",
+  "action": "PEDIR_DATOS_CREDITO",
+  "response": "👋Hola, cómo estás?  Para *PAGAR EN CUOTAS* te solicitamos\n\nℹ️ estos datos 📝 (POR FAVOR ENVIALOS TODOS JUNTOS EN UN SOLO MENSAJE)\n\nNombre :\nApellido:\nDni:\nLocalidad :\nProducto de interés:\nCelular:\nY te ofrecemos la mejor oferta disponible que tenemos para vos.\n\n\n*En el transcurso de 24 hs te informaremos  en la brevedad, si podes retirar tu producto sin anticipo pagando la 1 cuota a los 60 dias*",
+  "session": {
+    "nombre_completo": null,
+    "dni": "12345678",
+    "localidad": null,
+    "monto_solicitado": null,
+    "telefono": null,
+    "banco": null,
+    "producto_interes": "Moto"
+  }
+}

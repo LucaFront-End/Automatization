@@ -1,0 +1,15 @@
+{
+  "message": "luca dessena 48379858 500mil 1126547874",
+  "intent": "DATOS",
+  "action": "PROCESAR_DATOS",
+  "response": "¡Gracias! Recibimos parte de tu información, pero para completar tu solicitud todavía nos falta: *Localidad, Banco/Brou*. ¿Podrías pasárnoslo? 🙌",
+  "session": {
+    "nombre_completo": "Luca Dessena",
+    "dni": "48379858",
+    "localidad": null,
+    "monto_solicitado": 500000,
+    "telefono": "1126547874",
+    "producto_interes": null,
+    "banco": null
+  }
+}

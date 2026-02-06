@@ -1,0 +1,15 @@
+{
+  "message": "quiero 250 mil mi cel es 1122334455",
+  "intent": "DATOS",
+  "action": "PROCESAR_DATOS",
+  "response": "ℹ️ *Información incompleta para PRESTAMOS PERSONALES*\n\nFaltan estos campos obligatorios: *Nombre y Apellido, DNI, Localidad, Banco/Brou*.\n\n⚠️ Por favor, **reenvía TODOS los datos completos en un solo mensaje** para poder procesar tu solicitud. 🙌",
+  "session": {
+    "nombre_completo": null,
+    "dni": null,
+    "localidad": null,
+    "monto_solicitado": 25000000,
+    "telefono": "1122334455",
+    "banco": null,
+    "producto_interes": null
+  }
+}
